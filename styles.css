@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Galería Maravillas del Mundo</title>
+<link rel="stylesheet" href="styles/styles.css">
+</head>
+<body class="inicio">
+
+<h1>5 MARAVILLAS DEL MUNDO</h1>
+<button id="botonEntrar">Entrar</button>
+
+<script>
+document.getElementById("botonEntrar").addEventListener("click", ()=>{
+    window.location.href = "main.html";
+});
+</script>
+
+</body>
+</html>

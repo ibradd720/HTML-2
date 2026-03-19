@@ -1,0 +1,32 @@
+<galeria xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="tarjetas.xsd">
+<tarjeta>
+<titulo>Gran Muralla China</titulo>
+<texto>Muralla histórica de China</texto>
+<imagen>img/muralla.avif</imagen>
+</tarjeta>
+
+<tarjeta>
+<titulo>Petra</titulo>
+<texto>Ciudad en Jordania</texto>
+<imagen>img/JORDANIA.webp</imagen>
+</tarjeta>
+
+<tarjeta>
+<titulo>Cristo Redentor</titulo>
+<texto>Brasil</texto>
+<imagen>img/Redentor.jpg</imagen>
+</tarjeta>
+
+<tarjeta>
+<titulo>Machu Picchu</titulo>
+<texto>Perú</texto>
+<imagen>img/Machu.jpg</imagen>
+</tarjeta>
+
+<tarjeta>
+<titulo>Coliseo Romano</titulo>
+<texto>Italia</texto>
+<imagen>img/coliseo.jpg</imagen>
+</tarjeta>
+</galeria>
+
